@@ -1,0 +1,8 @@
+{"question": "How does Reciprocal Rank Fusion merge ranked lists?", "relevant_doc_ids": ["hybrid-search"], "answer_contains": ["Reciprocal Rank Fusion"]}
+{"question": "What does Recall@k measure?", "relevant_doc_ids": ["evaluation"], "answer_contains": ["Recall@k"]}
+{"question": "Why should a RAG system abstain?", "relevant_doc_ids": ["evaluation"], "answer_contains": ["abstains"]}
+{"question": "Why do chunks overlap when chunking documents?", "relevant_doc_ids": ["hybrid-search"], "answer_contains": ["Overlap"]}
+{"question": "中文檢索為什麼用 bigram？", "relevant_doc_ids": ["operations"], "answer_contains": ["bigram"]}
+{"question": "How do I roll back a bad index build?", "relevant_doc_ids": ["operations"], "answer_contains": ["rolled back"]}
+{"question": "What is the capital of Atlantis and its population?", "relevant_doc_ids": []}
+{"question": "Explain quantum chromodynamics lattice gauge theory results", "relevant_doc_ids": []}
